@@ -29,7 +29,15 @@ public class UI {
         public static final String ANSI_PURPLE_BACKGROUND = "\u001B[45m";
         public static final String ANSI_CYAN_BACKGROUND = "\u001B[46m";
         public static final String ANSI_WHITE_BACKGROUND = "\u001B[47m";
-        
+
+
+   // https://stackoverflow.com/questions/2979383/java-clear-the-console
+        public static void clearScreen() {
+   System.out.println("LIMPEZA EXECUTADA");
+    System.out.print("\033[2J\033[H");
+    System.out.flush();   
+  
+}
     public static ChessPosition readChessPosition(Scanner sc){
        try{
         String s = sc.nextLine();
