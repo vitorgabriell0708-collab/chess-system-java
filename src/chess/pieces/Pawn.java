@@ -39,7 +39,7 @@ public Pawn(Board board, Color color){
             }
         }
         else{
-            p.setValues(position.getRow() +1 , position.getColumn());
+            p.setValues(position.getRow() + 1 , position.getColumn());
             if (getBoard().positionExists(p) && !getBoard().thereIsAPiece(p)) {
                 mat[p.getRow()][p.getColumn()] = true;
             }
